@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Friluft &amp; Form erbjuder enkel utrustning för vandring, camping och friluftsliv."
+    >
+    <title>Friluft &amp; Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
+
+    <header class="site-header">
+      <a class="brand" href="#start" aria-label="Friluft &amp; Form, gå till startsidan">
+        Friluft &amp; Form
+      </a>
+
+      <nav aria-label="Huvudmeny">
+        <ul class="nav-list">
+          <li><a href="#start">Start</a></li>
+          <li><a href="#products">Produkter</a></li>
+          <li><a href="#about">Om oss</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+          <li><a href="#privacy">Integritetspolicy</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="start" class="hero" aria-labelledby="start-heading">
+        <div>
+          <h1 id="start-heading">Välkommen till Friluft &amp; Form</h1>
+          <p>
+            Här hittar du enkel och användbar utrustning för vandring,
+            camping och dagar ute i naturen.
+          </p>
+          <a href="#products">Se våra produkter</a>
+        </div>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1465695954255-a262b0f57b40?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+            alt="Gult tält i en skog med solljus mellan träden"
+          >
+          <figcaption>Gör dig redo för nästa tur ut i naturen.</figcaption>
+        </figure>
+      </section>
+
+      <section id="products" aria-labelledby="products-heading">
+        <h2 id="products-heading">Produkter</h2>
+        <p>Upptäck fem enkla favoriter för ditt nästa friluftsäventyr.</p>
+
+        <div id="productList" class="product-list"></div>
+        <noscript>
+          <p>JavaScript behöver vara aktiverat för att produkterna ska visas.</p>
+        </noscript>
+      </section>
+
+      <section id="about" aria-labelledby="about-heading">
+        <div>
+          <h2 id="about-heading">Om oss</h2>
+          <p>
+            Friluft &amp; Form startades med idén att friluftsliv ska kännas
+            enkelt, tryggt och tillgängligt för alla.
+          </p>
+          <p>
+            Vi väljer praktiska produkter som passar lika bra på en kort
+            skogspromenad som på en helg med tält.
+          </p>
+        </div>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1693954100560-36dbf3d1623c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="Tält i en skog med berg i bakgrunden"
+          >
+          <figcaption>Enkla produkter för fler stunder utomhus.</figcaption>
+        </figure>
+
+        <figure class="video-figure">
+          <video controls preload="metadata" aria-label="En blomma som öppnar sig">
+            <source src="assets/inspiration.mp4" type="video/mp4">
+            Din webbläsare stödjer inte video.
+          </video>
+          <figcaption>
+            Naturens färger och former inspirerar hela vårt sortiment.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Kontakta oss</h2>
+        <p>Har du en fråga? Skicka ett meddelande så återkommer vi.</p>
+
+        <form action="#" method="post">
+          <label for="name">Namn</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+          >
+
+          <label for="email">E-post</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          >
+
+          <label for="subject">Ämne</label>
+          <select id="subject" name="subject" required>
+            <option value="">Välj ett ämne</option>
+            <option value="product">Fråga om en produkt</option>
+            <option value="order">Fråga om en beställning</option>
+            <option value="other">Övrig fråga</option>
+          </select>
+
+          <label for="message">Meddelande</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <button type="submit">Skicka meddelande</button>
+        </form>
+
+        <p>
+          Uppgifterna används endast för att vi ska kunna svara på ditt
+          meddelande. Läs mer i vår <a href="#privacy">integritetspolicy</a>.
+        </p>
+      </section>
+
+      <section id="privacy" aria-labelledby="privacy-heading">
+        <h2 id="privacy-heading">Integritetspolicy</h2>
+        <p>
+          Kontaktformuläret frågar efter namn, e-postadress, ämne och meddelande.
+          Uppgifterna används endast för att kunna besvara din fråga.
+        </p>
+        <p>
+          Om du har frågor om hur uppgifterna hanteras kan du kontakta oss på
+          <a href="mailto:kontakt@friluftochform.se">kontakt@friluftochform.se</a>
+        </p>
+        <p>Detta är ett skolprojekt och inte juridisk rådgivning.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Friluft &amp; Form</strong></p>
+      <p>E-post: <a href="mailto:kontakt@friluftochform.se">kontakt@friluftochform.se</a></p>
+      <p>&copy; 2026 Friluft &amp; Form</p>
+      <p><a href="#privacy">Integritetspolicy</a></p>
+    </footer>
+  </body>
+</html>

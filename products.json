@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Friluftsmugg",
+    "description": "En tålig mugg för kaffe eller varm choklad vid lägerelden.",
+    "price": 149,
+    "image": "https://images.unsplash.com/photo-1592919210782-91f4f6f721a7?auto=format&fit=crop&w=700&q=80",
+    "imageAlt": "Mörk friluftsmugg på en trästock i skogen",
+    "badge": "Nyhet"
+  },
+  {
+    "id": 2,
+    "name": "Vandringsryggsäck",
+    "description": "En rymlig ryggsäck för matsäck, kläder och utrustning.",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80",
+    "imageAlt": "Mörk vandringsryggsäck med flera ytterfack",
+    "badge": ""
+  },
+  {
+    "id": 3,
+    "name": "Termosflaska",
+    "description": "En återanvändbar flaska som håller drycken varm eller kall.",
+    "price": 249,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=80",
+    "imageAlt": "Grön termosflaska i rostfritt stål",
+    "badge": "Populär"
+  },
+  {
+    "id": 4,
+    "name": "Kompass",
+    "description": "En enkel kompass som hjälper dig att hitta rätt på turen.",
+    "price": 199,
+    "image": "https://images.unsplash.com/photo-1611843467391-62f5abbc0d0a?auto=format&fit=crop&w=700&q=80",
+    "imageAlt": "Hand som håller en kompass utomhus",
+    "badge": ""
+  },
+  {
+    "id": 5,
+    "name": "Vandringskängor",
+    "description": "Stadiga kängor med bra grepp för skogsstigar och grusvägar.",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1775400787711-fbe7793fb5d3?auto=format&fit=crop&w=700&q=80",
+    "imageAlt": "Vandringskängor på en skogsstig",
+    "badge": "Rea"
+  }
+]
